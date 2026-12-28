@@ -1,6 +1,12 @@
+# Ali Fazeli
+
+> Bioinformatics, at the center.
+
 <p align="center">
-  <img src="hero.webp" alt="Ali Fazeli. Bioinformatics, at the center. A eukaryotic cell cut open, with the nucleus and its chromatin in the middle and a mitochondrion labeled. Computer engineering student. I write Python for biological data: sequence files, variant tables, and the small tools that sit around them. Django and JavaScript are the other half of my work." width="100%">
+  <img src="cell.webp" alt="A eukaryotic cell cut open. The nucleus and its chromatin sit at the center, with mitochondria and endoplasmic reticulum around them." width="100%">
 </p>
+
+Computer engineering student. I write Python for biological data: sequence files, variant tables, and the small tools that sit around them. Django and JavaScript are the other half of my work.
 
 ## From cell to code
 
