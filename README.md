@@ -1,45 +1,25 @@
-# Ali Fazeli
+<h1 align="center">Hi 👋, I'm Ali</h1>
+<h3 align="center">I am a Python programmer</h3>
 
-> Bioinformatics, at the center.
+<img align="right" alt="ali" width = "400" src = "https://cdn.dribbble.com/users/1708816/screenshots/15637256/media/f9826f0af8a49462f048262a8502035b.gif">
 
-<p align="center">
-  <img src="cell.webp" alt="A eukaryotic cell cut open. The nucleus and its chromatin sit at the center, with mitochondria and endoplasmic reticulum around them." width="100%">
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=alifazeli20&label=Profile%20views&color=0e75b6&style=flat" alt="alifazeli20" /> </p>
+
+- 🌱 I’m currently learning **artificial intelligence**
+
+- 💬 Ask me about **python, artificial intelligence**
+
+- 📫 How to reach me **ali.fazeli.dev@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/ali fazeli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ali fazeli" height="30" width="40" /></a>
 </p>
 
-Computer engineering student. I write Python for biological data: sequence files, variant tables, and the small tools that sit around them. Django and JavaScript are the other half of my work.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
 
-## From cell to code
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=alifazeli20&show_icons=true&locale=en&layout=compact" alt="alifazeli20" /></p>
 
-### 1. The nucleus
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alifazeli20&" alt="alifazeli20" /></p>
 
-About two metres of DNA are folded into chromatin inside one nucleus. That packing is the first problem any tool in this field has to respect.
-
-### 2. The sequence
-
-Sequencing turns that folded molecule into letters: A, C, G, T, in files that run to gigabytes. Four letters, read at scale, with errors included.
-
-### 3. The code
-
-My part is the software around those files. Python for sequence data and variant tables, Django and JavaScript when the tool needs a face.
-
-## Selected work
-
-### [CellScope](https://github.com/AliFazeli20/cellscope)
-
-A prototype for exploring cells through computation. It started at a hackathon; I am still building it, and this repository is where that work happens in public.
-
-*Currently building.*
-
-### [Bookora](https://github.com/AliFazeli20/Bookora)
-
-A desktop library for Persian and English books: reading progress, quotes, statistics. Python and PySide6, data in SQLite.
-
-### [Interactive-Svg-Map](https://github.com/AliFazeli20/Interactive-Svg-Map)
-
-1,000 clickable land pieces, each with its own data and color.
-
----
-
-*Two metres of DNA sit inside one nucleus. I want software that can read that without flattening it.*
-
-[LinkedIn](https://www.linkedin.com/in/alifazeli20) · [ali.fazeli.dev@gmail.com](mailto:ali.fazeli.dev@gmail.com)
